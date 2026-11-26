@@ -2,7 +2,7 @@
 
 # 🗺️ Dijkstra Algorithm Visualizer
 
-**Watch the shortest-path algorithm think, one step at a time..**
+**Watch the shortest-path algorithm think, one step at a time...**
 
 An interactive web app that animates Dijkstra's algorithm on graphs you build yourself, with live distance tables, shortest-path output, and a step-by-step log.
 
